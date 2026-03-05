@@ -1,0 +1,15 @@
+/Users/yuliashapoval/RiderProjects/week5/week5/bin/Debug/net10.0/week5
+/Users/yuliashapoval/RiderProjects/week5/week5/bin/Debug/net10.0/week5.deps.json
+/Users/yuliashapoval/RiderProjects/week5/week5/bin/Debug/net10.0/week5.runtimeconfig.json
+/Users/yuliashapoval/RiderProjects/week5/week5/bin/Debug/net10.0/week5.dll
+/Users/yuliashapoval/RiderProjects/week5/week5/bin/Debug/net10.0/week5.pdb
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.AssemblyInfoInputs.cache
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.AssemblyInfo.cs
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.csproj.CoreCompileInputs.cache
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.sourcelink.json
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.dll
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/refint/week5.dll
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.pdb
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/week5.genruntimeconfig.cache
+/Users/yuliashapoval/RiderProjects/week5/week5/obj/Debug/net10.0/ref/week5.dll
